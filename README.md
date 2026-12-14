@@ -323,10 +323,10 @@
                 <li>Please arrive by <strong>3:30 PM</strong>. The ceremony starts around <strong>4 PM</strong>.</li>
             </ul>
 
-            <div class="alert-box">
-                <strong>Carpooling is encouraged!</strong> We made a group chat so everyone can coordinate: ask for a ride or offer one up.<br>
-                <em>Link: coming soon</em>
-            </div>
+                    <div class="alert-box">
+            <strong>Carpooling is encouraged!</strong> If you need a ride or can offer one up, please post in our Facebook group so everyone can coordinate.
+        </div>
+
         </section>
 
         <section>
