@@ -315,19 +315,19 @@
         </section>
 
         <section>
-            <h2>Getting There</h2>
-            <p>We'll meet at <strong>our house 150 North Cactus Road Apache Junction AZ, 85119</strong>. We'll get to the wedding location by driving past Canyon Lake and Tortilla Flat. It's a beautiful drive. 4WD is recommended on this road, but we'll hold the ceremony before it gets really bumpy, so you can make it without. Although! While you're out there, I recommend taking some time to explore Fish Creek ♡</p>
-            
-            <ul>
-                <li><strong>Meeting Point:</strong>33°32'05.0"N 111°22'21.5"W</a></li>
-                <li>Please arrive by <strong>3:30 PM</strong>. The ceremony starts around <strong>4 PM</strong>.</li>
-            </ul>
+    <h2>Getting There</h2>
+    <p>To avoid any confusion, we will be meeting at <strong>our house (150 North Cactus Road, Apache Junction, AZ 85119) at 1:30 PM</strong>. Anyone is welcome to meet us there and drive up together! We'll get to the wedding location by driving past Canyon Lake and Tortilla Flat. It's a beautiful drive. 4WD is recommended on this road, but we'll hold the ceremony before it gets really bumpy, so you can make it without. Although! While you're out there, I recommend taking some time to explore ♡</p>
+    
+    <ul>
+        <li><strong>Optional Caravan Meetup:</strong> 1:30 PM at 150 North Cactus Road, Apache Junction, AZ 85119</li>
+        <li><strong>Ceremony Coordinates (if meeting us there):</strong> 33°32'05.0"N 111°22'21.5"W</li>
+        <li>Please arrive at the ceremony site by <strong>3:30 PM</strong>. The ceremony starts around <strong>4:00 PM</strong>.</li>
+    </ul>
 
-                    <div class="alert-box">
-            <strong>Carpooling is encouraged!</strong> If you need a ride or can offer one up, please post in our Facebook group so everyone can coordinate.
-        </div>
-
-        </section>
+    <div class="alert-box">
+        <strong>Carpooling is encouraged!</strong> If you need a ride or can offer one up, please post in our Facebook group so everyone can coordinate.
+    </div>
+</section>
 
         <section>
             <h2>Ceremony</h2>
