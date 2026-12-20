@@ -316,10 +316,10 @@
 
         <section>
             <h2>Getting There</h2>
-            <p>We'll meet at <strong>Fish Creek Vista</strong>. You'll get there by driving past Canyon Lake and Tortilla Flat. It's a beautiful drive. 4WD is recommended on this road, but we'll hold the ceremony before it gets really bumpy, so you can make it without. Although! While you're out there, I recommend taking some time to explore Fish Creek ♡</p>
+            <p>We'll meet at <strong>our house 150 North Cactus Road Apache Junction AZ, 85119</strong>. We'll get to the wedding location by driving past Canyon Lake and Tortilla Flat. It's a beautiful drive. 4WD is recommended on this road, but we'll hold the ceremony before it gets really bumpy, so you can make it without. Although! While you're out there, I recommend taking some time to explore Fish Creek ♡</p>
             
             <ul>
-                <li><strong>Meeting Point:</strong> <a href="https://google.com" target="_blank">Fish Creek Vista — 22019 AZ-88, Apache Junction, AZ 85119</a></li>
+                <li><strong>Meeting Point:</strong>33°32'05.0"N 111°22'21.5"W</a></li>
                 <li>Please arrive by <strong>3:30 PM</strong>. The ceremony starts around <strong>4 PM</strong>.</li>
             </ul>
 
